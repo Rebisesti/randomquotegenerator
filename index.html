@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <header>
+        <h1>Famous Quotes of Fictional Characters</h1>
+    </header>
+
+    <main>
+
+        <style>
+            .shadow {
+                text-shadow: 2px 2px 4px #800000;
+            }
+        </style>
+
+        <article>
+
+            <img src="images/DarthVader.jpg" alt="Darth Vader">
+            <img src="images/All_Might.jpg" alt="All-Might">
+            <img src="images/Thanos_alt.jpg" alt="Thanos">
+            <img src="images/OptimusPrime(alt).jpg" alt="Optimus Prime">
+        </article>
+
+        <p>
+            When it comes to quotes, some of the most famous and well loved characters always have at least a few worthy of note. Many of these quotes are what can help define a character and sement their legacy in the halls of history.
+        </p>
+
+        <p>
+            Many of these quotes become their most well known lines, even surpassing their signature catchphrases in some instances. Characters like Optimus, Superman and Thanos are well known by their imfamous catchphrases. Even side characters within a story can obtain infamy by giving off incredible quotes. 
+        </p>
+
+        <h2>The characters I choose to pick the quotes of are as follows:</h2>
+        <ul>
+            <li>
+                Darth Vader, the infamous sith lord of the Star Wars franchise and father to the main character Luke Skywalker
+            </li>
+            <li>
+                Optimus Prime, the beloved leader of the Autbots from the Transformers franchise
+            </li>
+            <li>
+                Thanos, the main villain of the Marvel Cinematic Universe's Infinity Saga and the most well known weilder of the infinity stones
+            </li>
+            <li>
+                All-Might, the Symbol of Peace of the My Hero Academia universe and the mentor of the series's main characters
+            </li>
+        </ul>
+
+        <h3>CHECK OUT <span class="shadow">THESE</span> CHARACTERS QUOTES</h3>
+        <div id="container">
+            <p id="quotation"></p>
+            <p id="author"></p>
+            <button id="generate">Generate Quote</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="copyrightyear"></span> Random Quote Generator</p>
+    </footer>
+
+</body>
+
+</html>
+<script src="js/script.js"></script>
+
+<script>
+    const d = new Date();
+    document.getElementById('copyrightyear').innerHTML = d.getFullYear();
+</script>
